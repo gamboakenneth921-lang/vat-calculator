@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="card">
+        <h2>quick pos system</h2>
+        <label>Produc name:</label>
+        <input type="text" id="product-name" placeholder="Select Product">
+        
+         <label>Price:</label>
+          <input type="number" id="product-price" placeholder="0.00">
+
+          <label>Qunatity:</label>
+          <input type="number" id="product-qty" placeholder="1">
+
+          <button onclick="generateReceipt()">Print receipt</button>
+
+
+
+   </div>
+   <div id="receipt-area">
+
+   </div>
+   </body>
+   
+    <script src="counter.js"></script>
+</body>
+</html>
